@@ -2,7 +2,7 @@
 
 I study computer science at DHBW Lörrach and build iPhone apps and websites. What interests me most right now is AI that runs on the device, so personal data can stay there.
 
- **[hello@valentinm.dev](mailto:hello@valentinm.dev)**
+**[valentinm.dev](https://valentinm.dev)** · **[hello@valentinm.dev](mailto:hello@valentinm.dev)**
 
 ## Selected work
 
@@ -27,13 +27,13 @@ An iOS app that reads workouts, sleep and heart data from Apple Health and expla
 
 <br />
 
-<img src="./assets/minduly.png" alt="Minduly: one typed sentence becomes four to-dos with due dates" width="100%" />
+<img src="./assets/minduly.png" alt="Minduly, productivity with local AI: one typed sentence becomes four to-dos with due dates" width="100%" />
 
 ### Minduly
 
 **In progress**, my own project, not on the App Store yet
 
-One text field for everything on your mind. Minduly keeps the text as a note and turns it into to-dos with due dates.
+A productivity tool with local AI. Notes, to-dos, calendar and focus sessions live in one iPhone app, and you fill it by typing what is on your mind. The AI runs on the phone and sorts it into notes and to-dos with due dates.
 
 - **Typed model output:** Apple's on-device model fills a Swift type directly, so there is no text to parse and to-dos stream in one by one.
 - **Works without AI:** a small English and German parser takes over when the model is unavailable or fails.
